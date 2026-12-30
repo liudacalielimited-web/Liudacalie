@@ -14,7 +14,7 @@ function art(w,h,s,ink){
 }
 if(!T||!host)LC.noGL(); else try{
 const R=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
-R.outputEncoding=T.sRGBEncoding; const touch=matchMedia('(pointer:coarse)').matches;R.setPixelRatio(Math.min(devicePixelRatio,touch?1.6:2)); host.prepend(R.domElement);
+R.outputEncoding=T.sRGBEncoding; const touch=matchMedia('(pointer:coarse)').matches;R.setPixelRatio(Math.min(devicePixelRatio,touch?1.5:1.75)); host.prepend(R.domElement);
 const cam=new T.PerspectiveCamera(27,1,.1,60), S=new T.Scene();
 // Soft studio light
 {const e=new T.Scene(),box=(c,x,y,z,a,b,d)=>{const m=new T.Mesh(new T.BoxGeometry(a,b,d),new T.MeshBasicMaterial({color:new T.Color(c,c,c),side:T.DoubleSide}));m.position.set(x,y,z);e.add(m)};
@@ -46,7 +46,7 @@ function field(d,D){
   return (X,Y)=>{X=clamp(X,0,198.9);Y=clamp(Y,0,198.9);const i=X|0,j=Y|0,u=X-i,v=Y-j;return (at(i,j)*(1-u)+at(i+1,j)*u)*(1-v)+(at(i,j+1)*(1-u)+at(i+1,j+1)*u)*v};
 }
 function panel(d,side,depth,D,fold,bend){
-  const f=field(d,D),n=150,g=new T.PlaneGeometry(4,4,n,n),p=g.attributes.position,uv=g.attributes.uv;
+  const f=field(d,D),n=touch?84:110,g=new T.PlaneGeometry(4,4,n,n),p=g.attributes.position,uv=g.attributes.uv;
   for(let i=0;i<p.count;i++){const X=(p.getX(i)+2)*50,Y=(2-p.getY(i))*50,h=f(X,Y);
     p.setZ(i,side*(h*depth+h*fold(side*X+(side<0?200:0),Y)*.013)-bend*((X-100)/100)**2);if(side<0)uv.setX(i,1-uv.getX(i))}
   g.computeVertexNormals();
@@ -118,30 +118,31 @@ gift(){const g=new T.Group(),B=mat({roughness:.5}),Rb=mat({roughness:.3,side:T.D
 };
 
 const made={};let cur=null,id='',rx=.06,ry=-.4,vy=0,tx=null,held=false,lastTouch=0,seen=true,swap=0,pend=null,hop=0;
-const fit=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const need=Math.max(4.7,(cur?.wide||3.4)*1.16/cam.aspect);cam.position.set(0,.25,need/2/Math.tan(13.5*Math.PI/180)+1.2);cam.lookAt(0,-.05,0);cam.updateProjectionMatrix()};
+const fit=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const need=Math.max(4.7,(cur?.wide||3.4)*1.16/cam.aspect);cam.position.set(0,.25,need/2/Math.tan(13.5*Math.PI/180)+1.2);cam.lookAt(0,-.05,0);cam.updateProjectionMatrix();R.render(S,cam)};
 function show(n){turn.clear();cur=made[n]||=MAKE[n]();id=n;cur.g.position.y=cur.lift||0;turn.add(cur.g);shadow.position.y=cur.low-.06;shadow.scale.set(cur.wide*1.35,cur.wide*.62,1);fit()}
 const home=s=>s.place=='back'?Math.PI-.32:s.place=='side'?-Math.PI/2+.25:(cur.yaw??-.38);
 window.Studio={
-  update(s,why){const go=()=>{cur.paint(s)};
+  update(s,why){wake();const go=()=>{cur.paint(s)};
     if(s.prod!=id){if(!cur||calm){show(s.prod);go();ry=home(s);rx=cur.tilt??.08}else{pend=s;swap=.0001}}
     else{go();if(why&&why!='size'&&!calm)hop=1;if(why=='place')tx=home(s)}},
   shot(){R.render(S,cam);const c=can(160,160),k=R.domElement,m=Math.min(k.width,k.height);c.getContext('2d').drawImage(k,(k.width-m)/2,(k.height-m)/2,m,m,0,0,160,160);return c.toDataURL('image/png')},
-  spin(d){tx=(tx??ry)+d}
+  spin(d){wake();tx=(tx??ry)+d}
 };
 const el=R.domElement;el.style.touchAction='pan-y';let px,py;
-el.onpointerdown=e=>{held=true;tx=null;px=e.clientX;py=e.clientY;el.setPointerCapture(e.pointerId);host.classList.add('held')};
+el.onpointerdown=e=>{wake();held=true;tx=null;px=e.clientX;py=e.clientY;el.setPointerCapture(e.pointerId);host.classList.add('held')};
 el.onpointermove=e=>{if(!held)return;vy=(e.clientX-px)*.009;ry+=vy;if(e.pointerType=='mouse')rx=clamp(rx+(e.clientY-py)*.005,-.35,.7);px=e.clientX;py=e.clientY;lastTouch=performance.now()};
 el.onpointerup=el.onpointercancel=()=>{held=false;lastTouch=performance.now();host.classList.remove('held')};
 host.onkeydown=e=>{const d={ArrowLeft:-.5,ArrowRight:.5}[e.key];if(d&&e.target==host){e.preventDefault();Studio.spin(d);lastTouch=performance.now()}};
 new ResizeObserver(fit).observe(host);
-new IntersectionObserver(e=>{const was=seen;seen=e[0].isIntersecting;if(seen&&!was)requestAnimationFrame(tick)}).observe(host);
-let t0=0;
-function tick(t){if(!seen)return;if(touch&&!held&&!swap&&hop<.02&&t-t0<30)return requestAnimationFrame(tick);const dt=Math.min(.05,(t-t0)/1000||.016);t0=t;
+new IntersectionObserver(e=>{const was=seen;seen=e[0].isIntersecting;if(seen&&!was)wake()}).observe(host);
+let t0=0,woke=performance.now(),run=false;
+const wake=()=>{woke=performance.now();if(!run&&seen){run=true;requestAnimationFrame(tick)}};
+function tick(t){if(!seen){run=false;return}if(touch&&!held&&!swap&&hop<.02&&t-t0<30)return requestAnimationFrame(tick);const dt=Math.min(.05,(t-t0)/1000||.016);t0=t;
   if(!held){if(tx!=null){const d=tx-ry;ry+=d*Math.min(1,dt*6);if(Math.abs(d)<.004)tx=null}else{ry+=vy;vy*=Math.pow(.02,dt)}}
-  const idle=!calm&&!held&&t-lastTouch>2500?Math.sin(t/1700)*.16:0; turn.userData.i=(turn.userData.i||0)+(idle-(turn.userData.i||0))*Math.min(1,dt*2);
+  const idle=!calm&&!held&&t-lastTouch>2500&&t-woke<14000?Math.sin(t/1700)*.16:0; turn.userData.i=(turn.userData.i||0)+(idle-(turn.userData.i||0))*Math.min(1,dt*2);
   let k=1,sp=0;if(swap){swap+=dt/.75;if(swap>=.5&&pend){const s=pend;pend=null;show(s.prod);cur.paint(s);ry=home(s);rx=cur.tilt??.08;vy=0;tx=null}if(swap>=1)swap=0;else{const q=swap<.5?swap*2:2-swap*2;k=1-.45*q*q;sp=(swap<.5?q*q:-q*q)*2.6}}
-  turn.rotation.set(rx,ry+turn.userData.i+sp,0);hop*=Math.pow(.012,dt);const j=Math.sin((1-hop)*13)*hop*.055;turn.scale.set(k*(1+j),k*(1-j),k*(1+j));R.render(S,cam);requestAnimationFrame(tick)}
-show(LC.state.prod);cur.paint(LC.state);ry=home(LC.state);rx=cur.tilt??.08;requestAnimationFrame(tick);
+  turn.rotation.set(rx,ry+turn.userData.i+sp,0);hop*=Math.pow(.012,dt);const j=Math.sin((1-hop)*13)*hop*.055;turn.scale.set(k*(1+j),k*(1-j),k*(1+j));R.render(S,cam);if(!held&&!swap&&tx==null&&t-woke>15500&&Math.abs(vy)<.0005&&Math.abs(turn.userData.i)<.002&&hop<.01){run=false;return}requestAnimationFrame(tick)}
+show(LC.state.prod);cur.paint(LC.state);ry=home(LC.state);rx=cur.tilt??.08;wake();
 host.classList.add('on');
 }catch(e){console.warn(e);LC.noGL()}
 }

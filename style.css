@@ -1,3 +1,4 @@
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format('woff2');font-weight:400 700;font-display:swap}
 /* Tokens from fenty-beauty.design.md. Inter stands in for Brown, which is a licensed font. */
 :root{--ink:#000;--canvas:#fff;--surface:#f2f2f2;--hair:#d8d8d8;--mid:#666;--pv:#43095f;--pd:#231f20;color-scheme:light;--ease:cubic-bezier(.2,.8,.2,1)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#fff;--canvas:#090a0b;--surface:#1b1c1e;--hair:#3c3f42;--mid:#a9a9a9;--pv:#9a55cc;--pd:#8d8a90;color-scheme:dark}}
@@ -41,7 +42,7 @@ header nav a,header nav .only-m{display:block;padding:15px 20px;border-top:1px s
 #top::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 42% 42%,var(--glow),transparent);opacity:.5;transition:opacity .7s,background .4s}#top.pulse::before{opacity:.85;transition:none}
 #top .in{position:relative;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 320px;grid-template-areas:". . c" "a . c" "r r c";grid-template-rows:1fr auto auto;column-gap:20px;min-height:max(660px,min(820px,calc(100vh - 57px)));padding-block:20px}
 #stage3d{grid-area:1/1/3/3;position:relative;min-height:420px;margin:-20px 0 0 -20px;cursor:grab}#stage3d.held{cursor:grabbing}#stage3d:focus-visible{outline-color:#fff;outline-offset:-6px}
-#stage3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}#stage3d>svg{position:absolute;inset:8%;width:84%;height:84%}#stage3d.on>svg{display:none}
+#stage3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}#stage3d>svg{position:absolute;inset:8%;width:84%;height:84%}#stage3d .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}#stage3d.on>svg,#stage3d.on>.poster{display:none}
 .lead{grid-area:a;align-self:end;position:relative;z-index:2;pointer-events:none;padding-bottom:20px}.lead p{margin-top:10px}
 .rail{grid-area:r;z-index:2;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:3px}
 .rail button{flex:1 0 82px;border:1px solid #ffffff59;border-radius:10px;background:#0000004d;color:#fff;padding:8px 4px;cursor:pointer;font-size:14px;letter-spacing:.14px;transition:background .2s,color .2s,transform .15s}
@@ -135,7 +136,7 @@ footer :focus-visible{outline-color:#fff}
 .road{position:relative;height:clamp(330px,30vw,560px)}
 .road svg{position:absolute;overflow:visible;height:auto;transform:translate(-50%,-100%)}.road .far{width:6.5%;left:46%;top:43%}.road .mid{width:12.5%;left:55%;top:60%}.road .near{width:25%;left:73%;top:92%}
 .road .rock{animation:rock 1.1s ease-in-out infinite alternate;transform-origin:50% 92%}.road .mid .rock{animation-delay:-.4s}.road .far .rock{animation-delay:-.7s}@keyframes rock{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg) translateY(-3px)}}
-.road .wh{animation:spin 1.1s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.road:not(.go) *{animation-play-state:paused!important}.road .wh{animation:spin 1.1s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:900px){.ft{grid-template-columns:repeat(3,auto);justify-content:space-between}.ft>div:first-child{grid-column:1/-1}.road{height:360px}.road .far{width:12%;left:47%;top:40%}.road .mid{width:21%;left:60%;top:58%}.road .near{width:46%;left:69%;top:95%}}
 @media(max-width:520px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.fb{font-size:16px}}
 #chat{position:fixed;right:20px;bottom:20px;z-index:8;min-height:52px;padding:0 13px;background:#000;color:#fff;border-color:#fff}#chat:hover{background:#fff;color:#000;border-color:#000}
