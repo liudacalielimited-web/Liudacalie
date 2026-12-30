@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "liudacalie",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "." },
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "routes": [
+    { "pattern": "liudacalielimited.org", "custom_domain": true },
+    { "pattern": "www.liudacalielimited.org", "custom_domain": true }
+  ]
+}
