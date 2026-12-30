@@ -4,10 +4,11 @@
 <meta name="claude:search" content="Business website for Liudacalie Limited, a branding, corporate gifting and general supplies company in Ruiru, Kenya. Visitors design a T-shirt, cap, tote, mug, tumbler, notebook or gift box in a 3D product configurator, try embroidery and printing on an interactive bench, browse 20 products, and build a quote request to send. Black and white editorial look, light and dark, with colourful products and an ink-burst footer.">
 <meta name="description" content="Custom apparel, branded merchandise, corporate gifts and office supplies, designed, branded and delivered from Ruiru Town, Kenya.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#090a0b" media="(prefers-color-scheme:dark)">
 <link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preload" as="font" type="font/woff2" href="fonts/inter.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="preload" as="image" type="image/webp" media="(max-aspect-ratio:1/1)" imagesrcset="img/hero-tall-480.webp 480w,img/hero-tall-720.webp 720w,img/hero-tall-960.webp 960w" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" media="(min-aspect-ratio:1/1)" imagesrcset="img/hero-1366.webp 1366w,img/hero-1920.webp 1920w,img/hero-2576.webp 2576w" imagesizes="(min-aspect-ratio:3/2) 100vw, 150vh" fetchpriority="high">
 </head><body>
@@ -41,6 +42,7 @@
 <div class="tabs" id="tabs" role="group" aria-label="Filter products"></div></div>
 <p id="catnote" aria-live="polite"></p>
 <div id="grid"></div>
+<a class="btn alt see" href="#products">See all products</a>
 <p class="more">Not on the shelf? <a href="#quote">Tell us what you need</a> and we will make it happen.</p>
 </div></section>
 
@@ -169,7 +171,7 @@ function draw(why){
 function shelf(){
   $('grid').innerHTML=PR.map(([id,n,g,t,c])=>`<div class="p${id in s.cart?' in-q':''}" ${s.cat!='all'&&s.cat!=g?'hidden':''}><div class="pic">${svg(id,c==V?'var(--pv)':c)}</div><b>${n}</b><div class="do"><button type="button" data-p="${id}" aria-pressed="${id in s.cart}" aria-label="${n}: add to quote">${id in s.cart?'Added':'Add'}</button>${id in STU?`<button type="button" class="alt" data-try="${id}" aria-label="Design ${n} in 3D">3D</button>`:''}</div></div>`).join('');
   $('tabs').innerHTML=Object.entries(G).map(([k,v])=>`<button type="button" data-g="${k}" aria-pressed="${s.cat==k}">${v[0]}</button>`).join('');
-  $('catnote').textContent=G[s.cat][1]; $('catnote').style.display=G[s.cat][1]?'':'none';
+  $('grid').dataset.cat=s.cat;$('catnote').textContent=G[s.cat][1]; $('catnote').style.display=G[s.cat][1]?'':'none';
 }
 function items(){
   const k=Object.keys(s.cart);
@@ -284,7 +286,7 @@ const atFoot=new IntersectionObserver(e=>$('chat').classList.toggle('away',e[0].
 const PAGE={home:['home','Liudacalie Limited: branded merchandise and supplies, Ruiru'],top:['home'],products:['products','Products | Liudacalie Limited'],process:['process','How it works | Liudacalie Limited'],finishes:['process'],about:['about','About | Liudacalie Limited'],clients:['about'],quote:['quote','Get a quote | Liudacalie Limited']};
 let page='';
 function route(){
-  const id=location.hash.slice(1),to=PAGE[id]?id:'home',p=PAGE[to][0],moved=p!=page;page=p;menu(false);
+  const id=location.hash.slice(1),to=PAGE[id]?id:'home',p=PAGE[to][0],moved=p!=page;page=p;document.body.dataset.page=p;menu(false);
   for(const e of document.querySelectorAll('main>section'))e.hidden=!e.dataset.in.split(' ').includes(p);
   // one h1 per page: the first section's heading takes the role away from the home page
   document.querySelectorAll('main>section').forEach((e,i)=>{if(!i)return;const h=e.querySelector('h1,h2'),lead=p!='home'&&!e.hidden&&![...document.querySelectorAll('main>section')].slice(0,i).some(x=>!x.hidden),tag=lead?'H1':'H2';if(h.tagName!=tag){const n=document.createElement(tag);n.innerHTML=h.innerHTML;if(h.id)n.id=h.id;h.replaceWith(n)}});
