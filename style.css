@@ -159,3 +159,4 @@ input[type=range]::-webkit-slider-thumb{width:26px;height:26px;margin-top:-12px}
 @media(min-width:1800px){.hh{padding-inline:max(20px,calc((100vw - 1680px)/2 + 20px))}}
 #hq{white-space:nowrap}@media(max-width:480px){.wide{display:none}#hq{padding-inline:16px}}
 @media(max-width:700px),(max-height:480px){#chat.open span{max-width:0;margin:0}}
+#chat{transition:opacity .25s,transform .25s,visibility .25s}#chat.away{opacity:0;visibility:hidden;transform:translateY(12px)}
