@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Liudacalie Limited: branded merchandise and supplies, Ruiru</title>
+<meta name="claude:search" content="Business website for Liudacalie Limited, a branding, corporate gifting and general supplies company in Ruiru, Kenya. Visitors design a T-shirt, cap, tote, mug, tumbler, notebook or gift box in a 3D product configurator, try embroidery and printing on an interactive bench, browse 20 products, and build a quote request to send. Black and white editorial look, light and dark, with colourful products and an ink-burst footer.">
+<meta name="description" content="Custom apparel, branded merchandise, corporate gifts and office supplies, designed, branded and delivered from Ruiru Town, Kenya.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#090a0b" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Gabarito:wght@800&family=Fraunces:wght@700&family=Anton&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header><div class="in"><button type="button" id="mb" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+<nav id="menu" aria-label="Main"><a href="#home">Home</a><a href="#products">Products</a><a href="#process">How it works</a><a href="#about">About</a><a class="only-m" href="#quote">Get a quote</a></nav>
+<a href="#home" aria-label="Liudacalie Limited, home"><img class="lt" src="img/logo-black.png" alt="Liudacalie Limited" width="828" height="356"><img class="dk" src="img/logo-white.png" alt="Liudacalie Limited" width="828" height="356"></a>
+<a class="btn" id="hq" href="#quote"><span class="wide">Get a&nbsp;</span>quote<b aria-label="products on your quote"></b></a></div></header>
+
+<main>
+<section id="home" data-in="home"><picture><source media="(max-aspect-ratio:1/1)" type="image/webp" srcset="img/hero-tall-640.webp 640w,img/hero-tall-1004.webp 1004w" sizes="100vw"><source media="(max-aspect-ratio:1/1)" srcset="img/hero-tall.jpg"><source type="image/webp" srcset="img/hero-1440.webp 1440w,img/hero-2576.webp 2576w" sizes="(min-aspect-ratio:3/2) 100vw, 150vh"><img src="img/hero.jpg" width="2560" height="1440" alt="Five people in everyday streetwear leaning against a brightly painted mural wall" fetchpriority="high"></picture><div class="hh"><h1>Branded merchandise and corporate gifts in Ruiru, Kenya</h1><a class="btn" href="#top">Design yours in 3D</a></div></section>
+
+<section id="top" data-in="home"><div class="in">
+<div id="stage3d" tabindex="0" role="img" aria-label="3D preview of your design. Use the left and right arrow keys to turn it."></div>
+<div class="lead"><h2>Your brand deserves more than a template</h2><p>Design it here in 3D. We print, stitch, supply and deliver it from Ruiru Town.</p></div>
+<div class="rail" id="rail" role="group" aria-label="Product to design"></div>
+<div class="panel"><h2 id="pname">T-shirt</h2>
+<div><label class="l" for="brand">Brand name</label><input type="text" id="brand" maxlength="22" placeholder="Your brand" autocomplete="organization"><label class="file"><span id="logolab">Use my logo instead</span><input type="file" id="logo" accept="image/*"></label></div>
+<fieldset><legend>Lettering</legend><div class="seg" id="font"></div></fieldset>
+<fieldset><legend>Colour</legend><div class="sw" id="sw"></div></fieldset>
+<fieldset><legend>Print or thread colour</legend><div class="sw" id="ink"></div></fieldset>
+<fieldset id="finbox"><legend>Finish</legend><div class="seg" id="fin"></div></fieldset>
+<fieldset id="placebox"><legend>Position</legend><div class="seg" id="place"></div></fieldset>
+<div><label class="l" for="size">Size <output id="sv">100%</output></label><input type="range" id="size" min="50" max="130" step="1"></div>
+<button class="btn" type="button" id="addd">Add this design to my quote</button>
+<p id="did" role="status">A visual guide only. We send a mock-up for approval.</p></div>
+</div></section>
+
+<section id="products" data-in="home products"><div class="in">
+<div class="head"><div><p class="cap">The range</p><h2>What we brand and supply</h2><p>From a single custom piece to a full corporate order. Add what you need to your quote request, or open it in the 3D studio first.</p></div>
+<div class="tabs" id="tabs" role="group" aria-label="Filter products"></div></div>
+<p id="catnote" aria-live="polite"></p>
+<div id="grid"></div>
+<p class="more">Not on the shelf? <a href="#quote">Tell us what you need</a> and we will make it happen.</p>
+</div></section>
+
+<section id="process" data-in="home process"><div class="in"><h2>From your logo to your door</h2>
+<ol><li style="--i:0"><h3>Brief</h3><p>Share your logo, product choice, quantities and deadline.</p></li><li style="--i:1"><h3>Design</h3><p>We prepare a mock-up in your brand colours for approval.</p></li><li style="--i:2"><h3>Production</h3><p>Embroidery, printing and finishing with strict quality checks.</p></li><li style="--i:3"><h3>Delivery</h3><p>Prompt, reliable delivery to your door.</p></li></ol></div></section>
+
+<section id="finishes" data-in="process"><div class="in"><div class="fh"><div><p class="cap">Finishes</p><h2>Make it with your own hands</h2><p>Drag across the bench to stitch, press or print your name.</p></div><div class="seg" id="ftabs" role="group" aria-label="Finish"></div></div>
+<div class="bench" id="bench"><canvas aria-hidden="true"></canvas><input type="range" id="pull" min="0" max="1000" value="0" aria-label="How much of the finish is done"></div>
+<div class="fd" aria-live="polite"><h3 id="fn"></h3><p id="ft"></p></div>
+</div></section>
+
+<section id="about" data-in="about"><div class="in"><div class="ab"><div><h2>Branding is felt before it is read</h2>
+<p class="big">The right colour, the right fabric and the right finish tell your clients who you are long before you say a word.</p>
+<p>Liudacalie Limited is founder-led, with a sharp eye for modern design, print perfection and corporate gifting. We treat every order as a creative project, not a transaction, and put the same care into a single gift as into a large corporate order.</p></div>
+<dl><div><dt>Creativity</dt><dd>Fresh, modern ideas, never cookie-cutter templates.</dd></div><div><dt>Quality</dt><dd>Heavy-gsm fabrics, crisp embroidery and vivid finishes.</dd></div><div><dt>Reliability</dt><dd>Quick turnarounds and dependable delivery, every time.</dd></div><div><dt>Partnership</dt><dd>Direct collaboration, so your brand is treated as our own.</dd></div><div><dt>Integrity</dt><dd>Honest advice, transparent dealings and consistent standards.</dd></div></dl></div>
+<div class="vm"><div><h3>Our vision</h3><p>To be the most trusted one-stop partner for branding, corporate gifting and general supplies, recognised for creative flair, flawless finishing and dependable service.</p></div><div><h3>Our mission</h3><p>To turn ordinary branding into unforgettable visual statements by delivering bespoke design, high-quality merchandise and reliable supplies, treating every client’s brand as our own.</p></div></div>
+<div class="serve"><h3>Who we serve</h3><p>Corporate organisations, small and medium businesses, schools and institutions, NGOs and public entities, events and start-ups.</p></div>
+</div></section>
+
+<section id="clients" data-in="home about"><div class="in"><p class="cap">Clients</p><h2>Brands that work with us</h2>
+<div class="cl"><div>Kadri Organics</div><div>Roku Networks</div></div>
+<p class="cap">Our partners</p>
+<div class="pt"><div><img loading="lazy" decoding="async" src="img/hillman.png" alt="Hillman Paints"></div><div><img loading="lazy" decoding="async" src="img/mtcare.png" alt="MTcare IQ Ltd"></div><div><img loading="lazy" decoding="async" src="img/lt-kenya.png" alt="LT Kenya"></div></div>
+</div></section>
+
+<section id="quote" data-in="quote"><div class="in"><p class="cap">Your quote</p><h2>Ready to order? Send us your logo</h2>
+<div class="q"><form id="f" novalidate>
+<div class="w"><span class="lab">Products and quantities</span><div id="items"></div></div>
+<div><label for="nm">Your name</label><input id="nm" autocomplete="name"></div>
+<div><label for="co">Company</label><input id="co" autocomplete="organization"></div>
+<div class="w"><label for="dl">When do you need it?</label><input id="dl" placeholder="e.g. before 20 February"></div>
+<div class="w"><label for="nt">Anything else we should know?</label><textarea id="nt" rows="4" placeholder="Sizes, colours, delivery place"></textarea></div>
+<div class="w send"><a class="btn" id="wa" target="_blank" rel="noopener" href="#quote">Send on WhatsApp</a><a class="btn alt" id="em" href="#quote">Send by email</a><button class="btn alt" type="button" id="cp">Copy request</button></div>
+<p class="w" id="msg" role="status">Attach your logo to the message before you send it.</p>
+</form>
+<aside class="info"><h3>Talk to us</h3>
+<p><strong>Phone</strong><a href="tel:+254716713624">0716 713 624</a><br><a href="tel:+254782850189">0782 850 189</a></p>
+<p><strong>WhatsApp</strong><a href="https://wa.me/254782850189?text=Hello%20Liudacalie%2C%20I%20would%20like%20to%20ask%20about%20branding." target="_blank" rel="noopener">+254 782 850 189</a></p>
+<p><strong>Email</strong><a href="mailto:liudacalielimited@gmail.com">liudacalielimited@gmail.com</a></p>
+<p><strong>Location</strong>Ruiru Town, Kenya</p><p><strong>Postal address</strong>P.O. Box 732-00232, Ruiru</p></aside></div></div></section>
+</main>
+
+<footer id="foot"><canvas aria-hidden="true"></canvas><div class="in"><div class="ft">
+<div><img src="img/logo-white.png" alt="Liudacalie Limited" width="828" height="356"><p>Your one-stop branding and supplies partner. Design, print, supply and deliver, all under one roof.</p>
+<div class="ic"><a href="https://wa.me/254782850189?text=Hello%20Liudacalie%2C%20I%20would%20like%20to%20ask%20about%20branding." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20.500l1.300-4.200A8.500 8.500 0 1 1 8.500 19.400Z"/><path d="M8.500 10.500h7M8.500 14h4.500"/></svg></a><a href="tel:+254716713624" aria-label="Call 0716 713 624"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h3.500l1.500 5-2.300 1.500a12 12 0 0 0 5.800 5.800L16 13l5 1.500V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3Z"/></svg></a><a href="mailto:liudacalielimited@gmail.com" aria-label="Email liudacalielimited@gmail.com"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m4 7.500 8 6 8-6"/></svg></a></div></div>
+<div><h3>Products</h3><ul id="fcat"><li><a href="#products" data-g="a">Custom apparel</a></li><li><a href="#products" data-g="m">Merchandise</a></li><li><a href="#products" data-g="g">Corporate gifting</a></li><li><a href="#products" data-g="s">General supplies</a></li></ul></div>
+<div><h3>Company</h3><ul><li><a href="#about">About us</a></li><li><a href="#clients">Clients</a></li><li><a href="#process">How it works</a></li><li><a href="#finishes">Finishes</a></li></ul></div>
+<div><h3>Order</h3><ul><li><a href="#top">Design in 3D</a></li><li><a href="#quote">Get a quote</a></li><li><a href="https://wa.me/254782850189?text=Hello%20Liudacalie%2C%20I%20would%20like%20to%20ask%20about%20branding." target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+</div><div class="fb"><span>Ruiru Town, Kenya</span><span>Powered by <a href="https://veirahq.com/" target="_blank" rel="noopener">Veira</a></span></div></div>
+<div class="road" id="road"></div></footer>
+<a class="btn" id="chat" href="https://wa.me/254782850189?text=Hello%20Liudacalie%2C%20I%20would%20like%20to%20ask%20about%20branding." target="_blank" rel="noopener" aria-label="WhatsApp us"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20.500l1.300-4.200A8.500 8.500 0 1 1 8.500 19.400Z"/><path d="M8.500 10.500h7M8.500 14h4.500"/></svg><span>WhatsApp us</span></a>
+
+<script>
+{
+// ---- Edit contact details here ----
+const WHATSAPP='254782850189', EMAIL='liudacalielimited@gmail.com';
+
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const S='#1d0a28';                       // shadow tone
+const sh=(d,o=.16)=>`<path d="${d}" fill="${S}" opacity="${o}"/>`, li=(d,o=.35)=>`<path d="${d}" fill="#fff" opacity="${o}"/>`;
+const ln=(d,c=S,w=2,o=.3)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" opacity="${o}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const TEE='M70 20C58 25 44 30 34 38C22 48 14 66 8 84Q22 95 40 99L50 82C52 112 51 150 49 182Q100 192 151 182C149 150 148 112 150 82L160 99Q178 95 192 84C186 66 178 48 166 38C156 30 142 25 130 20Q100 42 70 20Z';
+const body=c=>`<path d="${TEE}" fill="${c}"/>`+sh('M50 82C52 112 51 150 49 182Q60 185 70 186C62 150 64 110 50 82Z')+sh('M150 82C148 112 149 150 151 182Q136 186 124 187C140 150 136 110 150 82Z')+ln('M50 82Q50 62 56 48M150 82Q150 62 144 48')+ln('M12 82Q26 91 41 95M188 82Q174 91 159 95M50 176Q100 186 150 176',S,1.4,.35);
+// Every product is drawn in a 200 x 200 box; c is its colour
+const ART={
+tee:c=>body(c)+`<path d="M70 20Q100 42 130 20L136 23Q100 58 64 23Z" fill="${c}"/>`+sh('M70 20Q100 42 130 20L136 23Q100 58 64 23Z',.22)+sh('M70 20Q100 28 130 20Q100 42 70 20Z',.5),
+polo:c=>body(c)+sh('M72 20Q100 28 128 20L100 52Z',.5)+`<path d="M93 48H107V92H93Z" fill="${c}"/>`+sh('M93 48H107V92H93Z',.14)+`<path d="M70 18L62 26L80 56L100 46ZM130 18L138 26L120 56L100 46Z" fill="${c}"/>`+li('M70 18L62 26L80 56L100 46ZM130 18L138 26L120 56L100 46Z',.25)+'<g fill="#fff"><circle cx="100" cy="62" r="2.6"/><circle cx="100" cy="80" r="2.6"/></g>',
+hoodie:c=>`<path d="M62 34C44 38 34 48 28 66L10 160Q22 170 38 168L50 112V176Q100 186 150 176V112L162 168Q178 170 190 160L172 66C166 48 156 38 138 34Z" fill="${c}"/>`+sh('M50 112L56 70L62 178L50 176ZM150 112L144 70L138 178L150 176Z')+`<path d="M58 40Q60 10 100 10T142 40Q132 62 100 72Q68 62 58 40Z" fill="${c}"/>`+li('M58 40Q60 10 100 10T142 40Q132 62 100 72Q68 62 58 40Z',.14)+sh('M72 40Q74 22 100 22T128 40Q120 54 100 62Q80 54 72 40Z',.55)+ln('M90 62V104M110 62V100','#fff',3.5,1)+sh('M68 124H132L142 160H58Z',.2)+sh('M50 166Q100 176 150 166V176Q100 186 50 176ZM12 150L40 158L38 168Q22 170 10 160ZM188 150L160 158L162 168Q178 170 190 160Z',.2),
+cap:c=>`<path d="M30 122C26 70 58 38 104 38S172 74 168 122Q100 100 30 122Z" fill="${c}"/>`+sh('M104 38C146 38 172 74 168 122Q152 116 134 113C138 78 126 50 104 38Z',.16)+ln('M104 38C74 50 62 78 64 112M104 38C126 50 138 78 134 113')+`<ellipse cx="104" cy="38" rx="9" ry="5" fill="${c}"/>`+sh('M95 38a9 5 0 1 0 18 0a9 5 0 1 0-18 0',.25)+`<path d="M30 122Q100 98 168 122Q196 138 192 154Q184 160 168 150Q100 122 34 150Q14 160 8 150Q8 136 30 122Z" fill="${c}"/>`+sh('M30 122Q100 98 168 122Q196 138 192 154Q184 160 168 150Q100 122 34 150Q14 160 8 150Q8 136 30 122Z',.26)+ln('M20 138Q100 104 182 140','#fff',1.6,.5),
+vest:c=>`<path d="M62 18L82 18Q86 56 100 76Q114 56 118 18L138 18Q140 54 160 72V182H40V72Q60 54 62 18Z" fill="${c}"/>`+`<path d="M40 108H160V124H40ZM40 146H160V162H40Z" fill="#e8ecef"/><path d="M40 113H160M40 119H160M40 151H160M40 157H160" stroke="#a9b3bb" stroke-width="1.4"/><path d="M64 18H76Q78 70 82 108H66Q60 76 64 18ZM136 18H124Q122 70 118 108H134Q140 76 136 18Z" fill="#e8ecef" transform="translate(0 0)"/>`+ln('M100 76V182',S,3,.6)+ln('M62 18Q60 54 40 72V182H160V72Q140 54 138 18',S,3,.35),
+mug:c=>`<path d="M142 66H160Q184 66 184 98T140 146" fill="none" stroke="${c}" stroke-width="15"/><path d="M28 44V158Q28 172 44 172H130Q146 172 146 158V44Z" fill="#fff"/>`+sh('M122 44H146V158Q146 172 130 172H112Q124 160 122 44Z',.12)+`<ellipse cx="87" cy="44" rx="59" ry="13" fill="#fff"/><ellipse cx="87" cy="45" rx="52" ry="9.5" fill="${c}"/>`+`<circle cx="82" cy="112" r="27" fill="${c}"/><path d="M68 113l10 10 19-21" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`,
+tumbler:c=>`<path d="M58 36H142L128 180Q127 188 118 188H82Q73 188 72 180Z" fill="#fff"/>`+sh('M118 36H142L128 180Q127 188 118 188H102Q114 150 118 36Z',.14)+`<path d="M68.500 146H131.500L128 180Q127 188 118 188H82Q73 188 72 180Z" fill="${c}"/><rect x="52" y="22" width="96" height="16" rx="6" fill="${c}"/><path d="M62 22L66 10H134L138 22Z" fill="${c}"/>`+sh('M62 22L66 10H134L138 22Z',.25)+li('M66 44H73L82 178H78Z',.7),
+bottle:c=>`<path d="M78 48H122Q142 56 142 78V176Q142 190 128 190H72Q58 190 58 176V78Q58 56 78 48Z" fill="${c}"/>`+sh('M118 48H122Q142 56 142 78V176Q142 190 128 190H112Q126 178 126 78Q126 58 118 48Z',.2)+li('M68 80Q68 68 76 62V178Q68 176 68 170Z',.4)+`<rect x="74" y="26" width="52" height="24" rx="5" fill="var(--pd)"/><path d="M84 26V20Q84 8 100 8T116 20V26" fill="none" stroke="var(--pd)" stroke-width="7"/><rect x="58" y="104" width="84" height="44" fill="#fff" opacity=".92"/><path d="M76 126H124" stroke="${c}" stroke-width="9" stroke-linecap="round"/>`,
+pen:c=>[[c,-26,0],['#fff',8,14],['var(--pd)',42,0]].map(([k,x,y])=>`<g transform="translate(${x} ${y}) rotate(20 92 100)"><rect x="85" y="18" width="18" height="118" rx="7" fill="${k}"/><path d="M85 132H103L96 160H92Z" fill="#c9bfd2"/><path d="M92 160h4l-2 8z" fill="var(--pd)"/><rect x="85" y="74" width="18" height="6" fill="#ffc52e"/><rect x="100" y="26" width="6" height="44" rx="3" fill="#ffc52e"/>${sh('M97 18Q103 18 103 25V132H97Z',.15)}</g>`).join(''),
+umbrella:c=>`<path d="M100 26V164Q100 184 118 184T136 166" fill="none" stroke="var(--pd)" stroke-width="6" stroke-linecap="round"/><path d="M10 104C14 54 52 24 100 24S186 54 190 104Q176 90 160 104Q144 90 130 104Q116 90 100 104Q84 90 70 104Q56 90 40 104Q24 90 10 104Z" fill="${c}"/><path d="M100 24C76 36 68 70 70 104Q84 90 100 104Q116 90 130 104C132 70 124 36 100 24Z" fill="#fff"/>`+sh('M100 24C148 24 186 54 190 104Q176 90 160 104C158 66 136 36 100 24Z',.18)+'<path d="M100 24V14" stroke="var(--pd)" stroke-width="6" stroke-linecap="round"/>',
+usb:c=>`<g transform="rotate(-38 100 100)"><rect x="150" y="80" width="38" height="40" rx="3" fill="#d6d0dc"/><path d="M162 90h10v7h-10zM162 103h10v7h-10z" fill="var(--pd)"/><rect x="34" y="70" width="118" height="60" rx="10" fill="${c}"/><path d="M58 64H112Q142 64 142 100T112 136H58Q22 136 22 100T58 64Z" fill="#eeeaf2" transform="rotate(24 58 100)"/><circle cx="58" cy="100" r="17" fill="var(--pd)"/><circle cx="58" cy="100" r="8" fill="#eeeaf2"/></g>`,
+tote:c=>`<path d="M70 72V48Q70 14 100 14T130 48V72" fill="none" stroke="#e3d9c6" stroke-width="9"/><path d="M36 62H164L172 180Q172 188 164 188H36Q28 188 28 180Z" fill="#fbf6ec"/>`+sh('M36 62H164L165 74H35ZM150 74H165L172 180Q172 188 164 188H146Q158 150 150 74Z',.08)+'<path d="M70 62V84M130 62V84" stroke="#e3d9c6" stroke-width="9"/>'+(c?`<path d="M100 164C64 140 62 122 74 113Q88 104 100 122Q112 104 126 113C138 122 136 140 100 164Z" fill="${c}"/>`:''),
+backpack:c=>`<path d="M80 30Q80 10 100 10T120 30" fill="none" stroke="var(--pd)" stroke-width="8"/><path d="M34 90Q20 96 20 116V160Q20 168 34 168ZM166 90Q180 96 180 116V160Q180 168 166 168Z" fill="${c}"/>`+sh('M34 90Q20 96 20 116V160Q20 168 34 168ZM166 90Q180 96 180 116V160Q180 168 166 168Z',.3)+`<path d="M34 78Q34 26 100 26T166 78V172Q166 188 150 188H50Q34 188 34 172Z" fill="${c}"/>`+ln('M50 84Q50 44 100 44T150 84','#fff',3,.7)+li('M52 112H148V166Q148 174 140 174H60Q52 174 52 166Z',.18)+ln('M52 124H148','#fff',3,.7)+'<rect x="84" y="62" width="32" height="22" rx="4" fill="#fff"/><path d="M130 124v18" stroke="#ffc52e" stroke-width="5" stroke-linecap="round"/>',
+lanyard:c=>`<path d="M62 8L94 92M138 8L106 92" stroke="${c}" stroke-width="14"/>${ln('M62 8L94 92M138 8L106 92','#fff',2.5,.8)}<rect x="90" y="84" width="20" height="20" rx="4" fill="#c9bfd2"/><rect x="54" y="102" width="92" height="90" rx="10" fill="#fff"/><path d="M54 126V112Q54 102 64 102H136Q146 102 146 112V126Z" fill="${c}"/><rect x="88" y="108" width="24" height="7" rx="3.5" fill="#fff"/><circle cx="78" cy="150" r="13" fill="#d8c3e6"/><path d="M100 144H134M100 157H124M66 176H134" stroke="#43095f" stroke-width="6" stroke-linecap="round"/>`,
+banner:c=>`<path d="M40 184H160L168 194H32Z" fill="var(--pd)"/><rect x="46" y="10" width="108" height="174" fill="#fff"/><path d="M46 10H154V84Q100 120 46 74Z" fill="${c}"/><path d="M46 74Q100 120 154 84V96Q100 132 46 86Z" fill="#ffc52e"/><circle cx="100" cy="50" r="20" fill="#fff"/><path d="M66 136H134M66 152H134M66 168H104" stroke="#43095f" stroke-width="7" stroke-linecap="round"/><rect x="42" y="6" width="116" height="7" rx="3" fill="var(--pd)"/>`,
+hamper:c=>`<path d="M100 40C60 56 34 96 38 132H162C166 96 140 56 100 40Z" fill="#fff" opacity=".45"/><rect x="58" y="82" width="26" height="56" rx="4" fill="#43095f"/><rect x="62" y="64" width="18" height="20" rx="3" fill="#ffc52e"/><rect x="88" y="94" width="34" height="44" rx="4" fill="#fff"/><path d="M88 108H122V122H88Z" fill="${c}"/><circle cx="138" cy="118" r="18" fill="#5cc4e0"/><path d="M28 130H172L158 184Q157 190 150 190H50Q43 190 42 184Z" fill="#d89a4a"/><path d="M34 148H166M38 166H162M60 130L66 190M86 130L88 190M114 130L112 190M140 130L134 190" stroke="#a86f28" stroke-width="4"/><path d="M100 42C70 8 46 22 58 38S84 48 100 42C130 8 154 22 142 38S116 48 100 42ZM96 42L78 70L92 66L100 48L108 66L122 70L104 42Z" fill="${c}"/>`,
+notebook:c=>`<g transform="rotate(9 100 100)"><rect x="60" y="30" width="112" height="146" rx="8" fill="#fff"/><rect x="66" y="26" width="112" height="146" rx="8" fill="#43095f"/></g><rect x="34" y="28" width="112" height="152" rx="9" fill="#fff"/><rect x="30" y="22" width="112" height="152" rx="9" fill="${c}"/>${sh('M30 31Q30 22 39 22H48V174H39Q30 174 30 165Z',.25)}<rect x="116" y="22" width="9" height="152" fill="#ffc52e"/><rect x="62" y="56" width="40" height="26" rx="4" fill="#fff"/>`,
+card:c=>`<g transform="rotate(-14 100 100)"><rect x="26" y="34" width="140" height="84" rx="6" fill="${c}"/><circle cx="96" cy="76" r="20" fill="#fff"/></g><g transform="rotate(6 100 120)"><rect x="42" y="88" width="142" height="86" rx="6" fill="#fff"/><path d="M42 94Q42 88 48 88H76L58 174H48Q42 174 42 168Z" fill="#43095f"/><path d="M92 112H150M92 130H168M92 144H156M92 158H140" stroke="#43095f" stroke-width="5" stroke-linecap="round"/></g>`,
+calendar:c=>`<path d="M22 172L34 184H178L182 166Z" fill="#c9bfd2"/><rect x="20" y="36" width="160" height="136" rx="8" fill="#fff"/><path d="M20 72V44Q20 36 28 36H172Q180 36 180 44V72Z" fill="${c}"/><g fill="#43095f">${[0,1,2,3].map(r=>[0,1,2,3,4,5].map(k=>r==3&&k>3||!r&&k<2?'':`<rect x="${34+k*23}" y="${84+r*21}" width="15" height="13" rx="3" ${r==1&&k==3?`fill="${c}"`:'opacity=".22"'}/>`).join('')).join('')}</g><g stroke="var(--pd)" stroke-width="5" stroke-linecap="round">${[40,64,88,112,136,160].map(x=>`<path d="M${x} 26V46"/>`).join('')}</g>`,
+office:c=>`<rect x="86" y="24" width="36" height="160" rx="4" fill="${c}"/><rect x="124" y="24" width="36" height="160" rx="4" fill="#43095f"/><g fill="#fff"><rect x="93" y="44" width="22" height="44" rx="3"/><rect x="131" y="44" width="22" height="44" rx="3"/></g><g fill="none" stroke="#fff" stroke-width="4"><circle cx="104" cy="158" r="8"/><circle cx="142" cy="158" r="8"/></g><g stroke-width="9" stroke-linecap="round"><path d="M36 112L28 58" stroke="#ffc52e"/><path d="M52 112V46" stroke="#f0178a"/><path d="M66 112L76 62" stroke="#fff"/></g><path d="M20 108H82L77 184H25Z" fill="var(--pd)"/>`
+};
+ART.gift=c=>`<rect x="30" y="84" width="140" height="100" rx="6" fill="${c}"/><rect x="22" y="62" width="156" height="32" rx="5" fill="${c}"/>${sh('M30 94H170V102H30Z',.25)}<path d="M90 62H110V184H90Z" fill="#ffc52e"/><path d="M100 60C70 26 46 38 56 54S84 64 100 60C130 26 154 38 144 54S116 64 100 60Z" fill="#ffc52e"/>`;
+const V='#43095f',P='#f0178a',B='#ffe1ef',L='#e7d6f4',K='#5cc4e0',Y='#ffc52e',W='#fff';
+// id, name, group, tile colour, product colour
+const PR=[['tee','T-shirts','a',L,P],['polo','Polo shirts','a',P,V],['hoodie','Hoodies','a',B,V],['cap','Caps','a',V,P],['vest','Reflective vests','a',K,'#ff7a1a'],
+['mug','Mugs','m',V,P],['bottle','Water bottles','m',B,K],['tumbler','Tumblers','m',K,V],['umbrella','Umbrellas','m',L,P],['tote','Tote bags','m',P,V],
+['pen','Pens','m',K,P],['backpack','Backpacks','m',L,V],['usb','USB drives','m',P,V],['lanyard','Lanyards and badges','m',B,P],['banner','Banners','m',V,P],
+['hamper','Gift hampers','g',B,P],['notebook','Diaries and notebooks','g',V,P],['card','Business cards','s',L,P],['calendar','Calendars','s',P,V],['office','Office supplies','s',K,P]];
+const G={all:['Everything',''],a:['Custom apparel','Polo shirts, tees and caps in heavy-gsm fabrics with crisp embroidery.'],m:['Branded merchandise','Mugs, tumblers and more, finished with vivid dye-sublimation.'],g:['Corporate gifting','Personalised gifting concepts that leave a lasting impression.'],s:['General supplies','Reliable supply of everyday business and organisational needs.']};
+
+const COL=[['Pink',P],['White','#f6f3f8'],['Violet',V],['Sky blue','#3fb3d6'],['Yellow',Y],['Orange','#ff6b1a'],['Green','#16875a'],['Black','#1b1420']];
+const INK=[['White','#ffffff'],['Violet',V],['Pink',P],['Gold','#d9a441'],['Yellow',Y],['Sky blue','#3fb3d6'],['Red','#d9202c'],['Black','#1b1420']];
+const FONT={bold:['Bold','800','Gabarito'],serif:['Classic','700','Fraunces'],tall:['Tall','400','Anton'],script:['Script','400','Pacifico']};
+// Products that can be designed in 3D: name, finishes, positions
+const pr=['print','Print'],em=['emb','Embroidery'],su=['print','Full-colour print'];
+const STU={tee:{n:'T-shirt',f:[pr,em],p:[['centre','Centre'],['chest','Left chest'],['back','Back']]},cap:{n:'Cap',f:[em,pr],p:[['front','Front'],['side','Side']]},tote:{n:'Tote bag',f:[pr],p:[['centre','Centre'],['corner','Corner'],['back','Back']]},mug:{n:'Mug',f:[su],p:[['front','Front'],['both','Both sides']]},tumbler:{n:'Tumbler',f:[pr],p:[['upright','Upright'],['across','Across']]},notebook:{n:'Notebook',f:[pr],p:[['centre','Centre'],['corner','Corner']]},gift:{n:'Gift box',f:[pr],p:[]}};
+const FL=['nm','co','dl','nt'], calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const thumb={};
+let s={brand:'',col:P,ink:'',font:'bold',fin:'print',place:'centre',size:100,prod:'tee',cat:'all',cart:{},d:{},f:{}}, logoImg=null, flat=false;
+const get=id=>PR.find(p=>p[0]==id), svg=(id,c)=>`<svg viewBox="0 0 200 200" aria-hidden="true">${ART[id](c)}</svg>`;
+const lum=h=>{const n=parseInt(h.slice(1),16);return .299*(n>>16)+.587*(n>>8&255)+.114*(n&255)};
+// Shared with studio.js
+const LC=window.LC={get state(){return s},get logo(){return logoImg},
+  ink:base=>s.ink||(lum(base)>150?(base=='#f7f4f9'&&lum(s.col)<200?s.col:V):'#ffffff'),
+  ribbon:c=>c==Y?V:lum(c)>200?P:Y,
+  text(x,name,font,ink,cx,cy,w,h){ // fits a name on one or two lines
+    const F=FONT[font],f=z=>`${F[1]} ${z}px ${F[2]},Figtree,sans-serif`,W=(name.trim()||'Your brand').split(/\s+/),half=Math.ceil(W.length/2);
+    const tries=[[W.join(' ')]];if(W.length>1)tries.push([W.slice(0,half).join(' '),W.slice(half).join(' ')]);
+    let best=[0];x.font=f(100);const lh=font=='script'?1.25:.98;for(const L of tries){const z=Math.min(100*w/Math.max(...L.map(l=>x.measureText(l).width+8)),h/(L.length*lh));if(z>best[0])best=[z,L]}
+    const [z,L]=best;x.font=f(z);x.fillStyle=ink;x.textAlign='center';x.textBaseline='alphabetic';L.forEach((l,i)=>x.fillText(l,cx,cy+z*.34+(i-(L.length-1)/2)*z*lh));return z},
+  stitch(x,w,h,g){ // turns whatever is drawn into slanted threads
+    x.save();x.globalCompositeOperation='source-atop';x.lineWidth=g*.42;for(let i=-h;i<w;i+=g){x.strokeStyle='rgba(0,0,0,.34)';x.beginPath();x.moveTo(i,h);x.lineTo(i+h*.5,0);x.stroke();x.strokeStyle='rgba(255,255,255,.4)';x.beginPath();x.moveTo(i+g*.5,h);x.lineTo(i+g*.5+h*.5,0);x.stroke()}
+    x.strokeStyle='rgba(0,0,0,.16)';x.lineWidth=g*.4;for(let y=g*3;y<h;y+=g*6){x.beginPath();for(let i=0;i<w;i+=g*2)x.lineTo(i,y+((i/g|0)%4)*g*.8);x.stroke()}x.restore()},
+  noGL(){flat=true;draw()}};
+function draw(why){
+  if(flat||!window.Studio)$('stage3d').querySelector('svg')?.remove(),flat&&$('stage3d').insertAdjacentHTML('beforeend',svg(s.prod,s.col));
+  window.Studio?.update(s,why);
+}
+
+function shelf(){
+  $('grid').innerHTML=PR.map(([id,n,g,t,c])=>`<div class="p${id in s.cart?' in-q':''}" ${s.cat!='all'&&s.cat!=g?'hidden':''}><div class="pic">${svg(id,c==V?'var(--pv)':c)}</div><b>${n}</b><div class="do"><button type="button" data-p="${id}" aria-pressed="${id in s.cart}" aria-label="${n}: add to quote">${id in s.cart?'Added':'Add'}</button>${id in STU?`<button type="button" class="alt" data-try="${id}" aria-label="Design ${n} in 3D">3D</button>`:''}</div></div>`).join('');
+  $('tabs').innerHTML=Object.entries(G).map(([k,v])=>`<button type="button" data-g="${k}" aria-pressed="${s.cat==k}">${v[0]}</button>`).join('');
+  $('catnote').textContent=G[s.cat][1]; $('catnote').style.display=G[s.cat][1]?'':'none';
+}
+function items(){
+  const k=Object.keys(s.cart);
+  $('items').innerHTML=k.map(id=>{const p=get(id)||[id,STU[id].n,'','',P];return `<div class="it">${thumb[id]?`<img src="${thumb[id]}" alt="">`:svg(id,p[4]==V?'var(--pv)':p[4])}<span>${p[1]}${s.d[id]?`<small>${esc(s.d[id])}</small>`:''}</span><span class="qt"><button type="button" data-step="-1" data-id="${id}" aria-label="Fewer ${p[1]}">−</button><input id="q-${id}" data-q="${id}" inputmode="numeric" maxlength="6" placeholder="Qty" aria-label="Quantity of ${p[1]}" value="${esc(s.cart[id])}"><button type="button" data-step="1" data-id="${id}" aria-label="More ${p[1]}">+</button></span><button type="button" data-x="${id}" aria-label="Remove ${p[1]}">×</button></div>`}).join('')||'<p class="none">Nothing added yet. <a href="#top">Design something in 3D</a>, <a href="#products">choose products</a>, or describe what you need below.</p>';
+  const n=$('hq').querySelector('b'),v=String(k.length||'');if(n.textContent!=v){n.textContent=v;n.classList.remove('bump');void n.offsetWidth;n.classList.add('bump')}
+}
+function text(){
+  const o=['Hello Liudacalie, I would like a quote.'], k=Object.keys(s.cart), f=s.f;
+  if(k.length)o.push('',...k.map(id=>`- ${get(id)?.[1]||STU[id].n}${s.cart[id]?': '+s.cart[id]:''}${s.d[id]?' ('+s.d[id]+')':''}`),'');
+  if(f.dl)o.push('Needed: '+f.dl); if(f.nt)o.push('Notes: '+f.nt);
+  const by=[f.nm,f.co||s.brand].filter(Boolean).join(', '); if(by)o.push('From: '+by);
+  return o.join('\n');
+}
+function links(){const t=encodeURIComponent(text());$('wa').href=`https://wa.me/${WHATSAPP}?text=${t}`;$('em').href=`mailto:${EMAIL}?subject=${encodeURIComponent('Quote request')}&body=${t}`}
+const slide=box=>{const k=[...$(box).children],i=k.findIndex(b=>b.getAttribute('aria-pressed')=='true');$(box).style.setProperty('--n',k.length||1);$(box).style.setProperty('--i',Math.max(0,i))};
+const press=(box,fn)=>{for(const b of $(box).children)b.setAttribute('aria-pressed',fn(b.dataset.v));slide(box)};
+// Sends a small copy of the product up to the quote button
+function fly(from,html){if(calm||!from)return;const a=from.getBoundingClientRect(),b=$('hq').getBoundingClientRect(),e=document.createElement('div');e.className='fly';e.innerHTML=html;e.style.left=a.left+a.width/2-42+'px';e.style.top=a.top+a.height/2-42+'px';document.body.append(e);const X=b.right-24-a.left-a.width/2,Y=b.top+b.height/2-a.top-a.height/2;
+  e.animate([{transform:'scale(1.3)'},{transform:`translate(${X*.45}px,${Y*.75-60}px) scale(1) rotate(-14deg)`,offset:.5},{transform:`translate(${X}px,${Y}px) scale(.2) rotate(8deg)`,opacity:.7}],{duration:720,easing:'cubic-bezier(.4,0,.4,1)'}).onfinish=()=>e.remove();navigator.vibrate?.(8)}
+function controls(){
+  const S=STU[s.prod],sw=(L,v)=>L.map(([n,c])=>`<button type="button" style="--k:${c}" data-v="${c}" aria-label="${n}" title="${n}" aria-pressed="${v==c}"></button>`).join(''),seg=(L,v)=>L.map(([k,n])=>`<button type="button" data-v="${k}" aria-pressed="${v==k}">${n}</button>`).join('');
+  if(!S.f.some(f=>f[0]==s.fin))s.fin=S.f[0][0]; if(S.p.length&&!S.p.some(p=>p[0]==s.place))s.place=S.p[0][0];
+  $('pname').textContent=S.n;$('sw').innerHTML=sw(COL,s.col);$('ink').innerHTML=sw(INK,s.ink);
+  $('font').innerHTML=Object.entries(FONT).map(([k,f])=>`<button type="button" data-v="${k}" aria-label="${f[0]}" title="${f[0]}" style="font-family:${f[2]};font-weight:${f[1]}" aria-pressed="${s.font==k}">Ag</button>`).join('');
+  $('fin').innerHTML=seg(S.f,s.fin);$('finbox').hidden=S.f.length<2;$('place').innerHTML=seg(S.p,s.place);$('placebox').hidden=!S.p.length;
+  for(const b of['font','fin','place'])slide(b);$('top').style.setProperty('--glow',s.col);$('size').value=s.size;$('sv').textContent=s.size+'%';$('size').style.setProperty('--v',(s.size-50)/.8+'%');
+  $('rail').innerHTML=Object.entries(STU).map(([k,v])=>`<button type="button" data-v="${k}" aria-pressed="${s.prod==k}">${svg(k,P)}${v.n}</button>`).join('');
+}
+function save(){window.claude?.hot?.snapshot(()=>s)}
+function pick(id,go){s.prod=id;s.fin=STU[id].f[0][0];controls();draw();save();if(go)location.hash=='#top'?route():location.hash='top'}
+function flip(id){if(id in s.cart){delete s.cart[id];delete s.d[id];delete thumb[id]}else s.cart[id]='';shelf();items();links();save()}
+const name=(L,v)=>L.find(x=>x[1]==v)?.[0].toLowerCase();
+function chosen(){const S=STU[s.prod],o=[name(COL,s.col)];if(logoImg)o.push('our logo');else if(s.brand.trim())o.push(`“${s.brand.trim()}” in ${FONT[s.font][0].toLowerCase()} lettering`);if(s.ink&&!logoImg)o.push(name(INK,s.ink)+(s.fin=='emb'?' thread':' print'));o.push(s.fin=='emb'?'embroidered':'printed');const p=S.p.find(p=>p[0]==s.place);if(p)o.push(p[1].toLowerCase());return o.join(', ')}
+
+let wait;const soon=()=>{clearTimeout(wait);wait=setTimeout(()=>{draw();bench.layers()},60)};
+$('brand').oninput=e=>{s.brand=e.target.value;if(logoImg){logoImg=null;$('logo').value='';$('logolab').textContent='Use my logo instead'}soon();links();save()};
+$('logo').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{if(!i.width){i.width=i.height=600}logoImg=i;$('logolab').textContent='Change logo';soon()};i.onerror=()=>{$('did').textContent='That file could not be opened. Try a PNG or JPG of your logo.'};i.src=r.result};r.readAsDataURL(f)};
+const opt=(box,key,after)=>$(box).onclick=e=>{const v=e.target.closest('button')?.dataset.v;if(v){s[key]=key=='ink'&&s.ink==v?'':v;press(box,k=>k==s[key]);draw(key);after?.();save()}};
+opt('sw','col',()=>{$('top').style.setProperty('--glow',s.col);$('top').classList.add('pulse');requestAnimationFrame(()=>requestAnimationFrame(()=>$('top').classList.remove('pulse')))});opt('ink','ink');opt('font','font',()=>bench.layers());opt('fin','fin');opt('place','place');
+$('rail').onclick=e=>{const v=e.target.closest('button')?.dataset.v;if(v){pick(v);$('rail').querySelector(`[data-v=${v}]`).focus({preventScroll:true})}};
+$('size').oninput=e=>{s.size=+e.target.value;$('sv').textContent=s.size+'%';e.target.style.setProperty('--v',(s.size-50)/.8+'%');draw();save()};
+$('addd').onclick=()=>{const id=s.prod;s.cart[id]??='';s.d[id]=chosen();if(window.Studio&&!flat)thumb[id]=Studio.shot();fly($('stage3d'),thumb[id]?`<img src="${thumb[id]}" alt="">`:svg(id,s.col));shelf();items();links();save();$('did').innerHTML=`${STU[id].n} added. <a href="#quote">Go to my quote</a>`};
+
+// The bench: a finished layer is revealed over an unfinished one as the tool is dragged across
+const FIN=[['emb','Embroidery','Crisp, durable stitched logos for polos, caps, hoodies and uniforms.'],['sub','Dye-sublimation','Vivid, long-lasting full-colour prints on mugs, apparel and more.'],['scr','Screen printing','Bold, high-quality screen and custom prints for tees, bags and promotional items.']];
+const bench=(()=>{
+  const el=$('bench'),c=el.querySelector('canvas'),x=c.getContext('2d'),r=$('pull');let k='emb',p=0,A,B,w=0,h=0,z=1,auto=0,played={};
+  const mk=()=>{const a=document.createElement('canvas');a.width=w;a.height=h;return a};
+  const mark=(y,ink)=>{if(logoImg){const i=logoImg,q=Math.min(w*.6/i.width,h*.6/i.height);y.drawImage(i,(w-i.width*q)/2,(h-i.height*q)/2,i.width*q,i.height*q)}else LC.text(y,s.brand,s.font,ink,w/2,h/2,w*.76,h*.62)};
+  const tone=(a,ink)=>{const y=a.getContext('2d');y.globalCompositeOperation='source-in';y.fillStyle=ink;y.fillRect(0,0,w,h);return a};
+  const weave=(y,base,g,o)=>{y.fillStyle=base;y.fillRect(0,0,w,h);for(let i=0;i<w;i+=g){y.fillStyle=`rgba(0,0,0,${o*(.6+Math.random()*.6)})`;y.fillRect(i,0,g*.45,h)}for(let i=0;i<h;i+=g){y.fillStyle=`rgba(255,255,255,${o*(.4+Math.random()*.5)})`;y.fillRect(0,i,w,g*.4)}};
+  function layers(){
+    z=Math.min(devicePixelRatio||1,2);w=c.width=Math.round(el.clientWidth*z);h=c.height=Math.round(el.clientHeight*z);if(!w)return;A=mk();B=mk();const a=A.getContext('2d'),b=B.getContext('2d'),g=4*z;
+    if(k=='emb'){
+      weave(a,V,g,.16);b.drawImage(A,0,0);
+      const o=mk(),y=o.getContext('2d');mark(y,'#fff');const ol=mk(),q=ol.getContext('2d');for(let i=0;i<16;i++)q.drawImage(o,Math.cos(i/16*6.283)*2.2*z,Math.sin(i/16*6.283)*2.2*z);q.globalCompositeOperation='destination-out';q.drawImage(o,0,0);q.globalCompositeOperation='destination-in';for(let i=0,D=mk(),d=D.getContext('2d');i<1;i++){d.fillStyle='#000';for(let u=-h;u<w;u+=14*z){d.beginPath();d.moveTo(u,h);d.lineTo(u+8*z,h);d.lineTo(u+8*z+h,0);d.lineTo(u+h,0);d.fill()}q.drawImage(D,0,0)}
+      a.globalAlpha=.75;a.drawImage(ol,0,0);
+      const t=mk(),m=t.getContext('2d');mark(m,P);
+      LC.stitch(m,w,h,5*z);m.globalCompositeOperation='source-atop';const l=m.createLinearGradient(0,h*.2,0,h*.8);l.addColorStop(0,'rgba(255,255,255,.28)');l.addColorStop(.55,'rgba(255,255,255,0)');l.addColorStop(1,'rgba(40,0,40,.3)');m.fillStyle=l;m.fillRect(0,0,w,h);
+      const e=mk(),f=e.getContext('2d');for(let i=0;i<16;i++)f.drawImage(t,Math.cos(i/16*6.283)*2.4*z,Math.sin(i/16*6.283)*2.4*z);tone(e,'#b30a63');LC.stitch(f,w,h,4*z);
+      b.shadowColor='rgba(15,0,25,.75)';b.shadowBlur=9*z;b.shadowOffsetY=5*z;b.drawImage(e,0,0);b.shadowColor='transparent';b.drawImage(t,0,0);
+    }else if(k=='sub'){
+      b.fillStyle='#fff';b.fillRect(0,0,w,h);const wave=(y,cols)=>cols.forEach((q,i)=>{y.fillStyle=q;y.beginPath();const t=h*(.02+i*.2);y.moveTo(0,t+h*.12);y.bezierCurveTo(w*.3,t-h*.22,w*.6,t+h*.42,w,t-h*.05);y.lineTo(w,h);y.lineTo(0,h);y.fill()});
+      wave(b,['#5cc4e0','#43095f','#f0178a','#ff7a1a','#ffc52e']);b.shadowColor='rgba(30,0,45,.35)';b.shadowBlur=22*z;mark(b,'#fff');b.shadowColor='transparent';
+      const l=b.createLinearGradient(0,0,0,h);l.addColorStop(0,'rgba(255,255,255,.34)');l.addColorStop(.18,'rgba(255,255,255,0)');l.addColorStop(.85,'rgba(0,0,0,0)');l.addColorStop(1,'rgba(0,0,0,.16)');b.fillStyle=l;b.fillRect(0,0,w,h);
+      a.fillStyle='#f2ece4';a.fillRect(0,0,w,h);a.save();a.globalAlpha=.3;a.filter='saturate(.45)';wave(a,['#8fb6c0','#7d6a8a','#c08aa6','#c9a58c','#cbbd8e']);a.restore();a.globalAlpha=.75;mark(a,'#f2ece4');a.globalAlpha=1;
+    }else{
+      weave(b,'#f6efe2',g,.05);const u=mk();mark(u.getContext('2d'),P);const dots=mk(),d=dots.getContext('2d');d.fillStyle=P;for(let i=0,s0=9*z;i<h;i+=s0*.86)for(let j=(i/(s0*.86)|0)%2*s0/2;j<w;j+=s0){d.beginPath();d.arc(j,i,s0*.3,0,7);d.fill()}d.globalCompositeOperation='destination-in';d.drawImage(u,0,0);
+      b.drawImage(dots,11*z,10*z);const v=mk();mark(v.getContext('2d'),V);b.drawImage(v,0,0);
+      a.fillStyle='#2f8f86';a.fillRect(0,0,w,h);const st=mk();mark(st.getContext('2d'),'#e9f3ee');a.drawImage(st,0,0);a.lineWidth=z*.6;a.strokeStyle='rgba(255,255,255,.16)';a.beginPath();for(let i=0;i<w;i+=5*z){a.moveTo(i,0);a.lineTo(i,h)}for(let i=0;i<h;i+=5*z){a.moveTo(0,i);a.lineTo(w,i)}a.stroke();
+    }
+    paint();
+  }
+  function paint(){
+    if(!A)return;const X=p*w;x.drawImage(A,0,0);if(X>0){x.save();x.beginPath();x.rect(0,0,X,h);x.clip();x.drawImage(B,0,0);x.restore()}
+    const T=(q,...S)=>{const g=x.createLinearGradient(X+q[0]*z,0,X+q[1]*z,0);S.forEach((c,i)=>g.addColorStop(i/(S.length-1),c));x.fillStyle=g;x.fillRect(X+q[0]*z,0,(q[1]-q[0])*z,h)};
+    if(k=='emb'){ // presser foot and needle ride the edge of the stitching
+      const y=h*(.5+.3*Math.sin(p*70));x.fillStyle='rgba(10,0,20,.35)';x.fillRect(X+6*z,0,16*z,y+14*z);T([-9,9],'#8d8797','#fff','#b9b3c4','#6f6980');x.clearRect;x.save();x.fillStyle='#fff';x.restore();
+      x.drawImage(p?B:A,Math.max(0,X-9*z),y,18*z,h-y,Math.max(0,X-9*z),y,18*z,h-y);x.drawImage(A,X,y,9*z,h-y,X,y,9*z,h-y);
+      x.fillStyle='#e9e5ef';x.beginPath();x.moveTo(X-4*z,y);x.lineTo(X+4*z,y);x.lineTo(X+z,y+40*z);x.lineTo(X-z,y+40*z);x.fill();x.fillStyle=P;x.beginPath();x.arc(X,y+26*z,1.8*z,0,7);x.fill();
+      x.strokeStyle='#ff7cc4';x.lineWidth=2*z;x.beginPath();x.moveTo(X,y+26*z);x.quadraticCurveTo(X-26*z,y+50*z,X-6*z,y+56*z);x.stroke();
+    }else if(k=='sub'){T([0,70],'rgba(30,10,40,.45)','rgba(30,10,40,0)');T([-14,34],'#cfc6bb','#fffdf9','#efe7dc','#c9beb0')}
+    else{T([26,58],'rgba(0,20,20,.45)','rgba(0,20,20,0)');T([-6,2],V,V);T([2,8],'#24332f','#51615c');T([8,30],'#a8682f','#e0a566','#c98a4a','#8d5423');x.fillStyle='rgba(60,25,0,.25)';for(let i=0;i<5;i++)x.fillRect(X+(11+i*4)*z,0,z*.8,h)}
+  }
+  function go(t){cancelAnimationFrame(auto);if(calm){p=t;r.value=p*1000;return paint()}const t0=performance.now(),f=p;const step=n=>{const q=Math.min(1,(n-t0)/2600),e=q<.5?2*q*q:1-(2-2*q)**2/2;p=f+(t-f)*e;r.value=p*1000;paint();if(q<1)auto=requestAnimationFrame(step)};auto=requestAnimationFrame(step)}
+  function tab(n){k=n;const F=FIN.find(f=>f[0]==n);$('ftabs').innerHTML=FIN.map(f=>`<button type="button" data-v="${f[0]}" aria-pressed="${f[0]==n}">${f[1]}</button>`).join('');slide('ftabs');$('fn').textContent=F[1];$('ft').textContent=F[2];p=0;layers()}
+  $('ftabs').onclick=e=>{const v=e.target.dataset.v;if(v){tab(v);$('ftabs').querySelector(`[data-v=${v}]`).focus();go(.62)}};
+  r.oninput=()=>{cancelAnimationFrame(auto);p=r.value/1000;paint()};
+  // the whole bench is the handle, so the tool follows the pointer from wherever it is pressed
+  el.addEventListener('pointermove',e=>{if(e.buttons&&e.pointerType=='mouse'){cancelAnimationFrame(auto);const b=el.getBoundingClientRect();p=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));r.value=p*1000;paint()}});
+  const sizeWatch=new ResizeObserver(()=>{if(Math.round(el.clientWidth*z)!=w||Math.round(el.clientHeight*z)!=h)layers()});sizeWatch.observe(el);
+  const first=new IntersectionObserver(e=>{if(e[0].isIntersecting){first.disconnect();go(.62)}},{threshold:.45});first.observe(el);
+  tab('emb');return {layers};
+})();
+const sew=new IntersectionObserver(e=>{if(e[0].isIntersecting){e[0].target.classList.add('go');sew.disconnect()}},{threshold:.3});sew.observe(document.querySelector('#process ol'));
+$('tabs').onclick=e=>{const g=e.target.dataset.g;if(g){s.cat=g;shelf();$('tabs').querySelector(`[data-g=${g}]`).focus();save()}};
+$('grid').onclick=e=>{const d=e.target.dataset;if(d.p){const v=e.target.closest('.p').querySelector('.pic svg');if(!(d.p in s.cart))fly(v,v.outerHTML);flip(d.p)}if(d.try)pick(d.try,true)};
+$('grid').onpointermove=e=>{const p=e.pointerType=='mouse'&&!calm&&e.target.closest('.p');if(p){const r=p.getBoundingClientRect();p.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*46+'deg');p.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*30+'deg');p.style.setProperty('--z',1.08)}};
+$('grid').onpointerout=e=>{const p=e.target.closest('.p');if(p&&!p.contains(e.relatedTarget))p.removeAttribute('style')};
+$('items').onclick=e=>{const d=e.target.dataset;if(d.x)flip(d.x);if(d.step){const v=parseInt(s.cart[d.id])||0,k=v+ +d.step,q=k<10?1:k<100?10:50,n=Math.max(0,d.step>0?v+(v<10?1:q):v-(v<=10?1:v<=100?10:50));s.cart[d.id]=n?String(n):'';$('q-'+d.id).value=s.cart[d.id];links();save()}};
+$('items').oninput=e=>{s.cart[e.target.dataset.q]=e.target.value;links();save()};
+for(const i of FL)$(i).oninput=e=>{s.f[i]=e.target.value;links();save()};
+$('f').onsubmit=e=>e.preventDefault();
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('cp').textContent='Copied';setTimeout(()=>$('cp').textContent='Copy request',1800);$('msg').textContent='Copied. Paste it into any message to us and attach your logo.'}catch{$('msg').textContent='Copying is blocked here. Use WhatsApp or email instead.'}};
+// Chat button opens up once the studio is out of the way; the menu marks the section in view
+const past=new IntersectionObserver(e=>$('chat').classList.toggle('open',!e[0].isIntersecting));past.observe($('top'));
+// Pages: each section names the pages it appears on (data-in); the address hash picks the page and the footer is shared by all
+const PAGE={home:['home','Liudacalie Limited: branded merchandise and supplies, Ruiru'],top:['home'],products:['products','Products | Liudacalie Limited'],process:['process','How it works | Liudacalie Limited'],finishes:['process'],about:['about','About | Liudacalie Limited'],clients:['about'],quote:['quote','Get a quote | Liudacalie Limited']};
+let page='';
+function route(){
+  const id=location.hash.slice(1),to=PAGE[id]?id:'home',p=PAGE[to][0],moved=p!=page;page=p;menu(false);
+  for(const e of document.querySelectorAll('main>section'))e.hidden=!e.dataset.in.split(' ').includes(p);
+  // one h1 per page: the first section's heading takes the role away from the home page
+  document.querySelectorAll('main>section').forEach((e,i)=>{if(!i)return;const h=e.querySelector('h1,h2'),lead=p!='home'&&!e.hidden&&![...document.querySelectorAll('main>section')].slice(0,i).some(x=>!x.hidden),tag=lead?'H1':'H2';if(h.tagName!=tag){const n=document.createElement(tag);n.innerHTML=h.innerHTML;if(h.id)n.id=h.id;h.replaceWith(n)}});
+  document.title=PAGE[p][1];for(const a of $('menu').children)a.getAttribute('href')=='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  if(moved){const m=document.querySelector('main');m.classList.remove('in-page');void m.offsetWidth;m.classList.add('in-page')}
+  const first=[...document.querySelectorAll('main>section')].find(e=>!e.hidden);
+  if(to==first.id)scrollTo({top:0,behavior:'instant'});else $(to).scrollIntoView({behavior:moved||calm?'instant':'smooth'});
+}
+function menu(on){$('mb').setAttribute('aria-expanded',on);$('menu').classList.toggle('open',on)}
+$('mb').onclick=()=>menu($('mb').getAttribute('aria-expanded')!='true');
+$('menu').onclick=e=>{if(e.target.closest('a'))menu(false)};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&$('menu').classList.contains('open')){menu(false);$('mb').focus()}});
+document.querySelector('main').addEventListener('pointerdown',()=>menu(false));
+// a link to the page already open still goes back to its start
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')==location.hash){e.preventDefault();route()}});
+addEventListener('hashchange',route);
+$('fcat').onclick=e=>{const g=e.target.dataset.g;if(g){s.cat=g;shelf();save()}};
+// Footer: delivery riders over an ink burst, drawn by a small shader
+const BODA=`<g class="rock"><g fill="#14131c">
+<g transform="translate(92 292)"><circle r="54" fill="none" stroke="#14131c" stroke-width="15"/><g class="wh"><path d="M-50 0H50M0-50V50M-35-35 35 35M35-35-35 35" stroke="#14131c" stroke-width="3.5"/><circle r="50" fill="none"/></g><circle r="15"/></g>
+<g transform="translate(330 292)"><circle r="54" fill="none" stroke="#14131c" stroke-width="15"/><g class="wh"><path d="M-50 0H50M0-50V50M-35-35 35 35M35-35-35 35" stroke="#14131c" stroke-width="3.5"/><circle r="50" fill="none"/></g><circle r="15"/></g>
+<path d="M92 292 160 226 250 232 214 300 150 306Z"/><path d="M326 296 286 176 300 170 342 290Z"/><path d="M168 240h76l14 40-22 34h-62l-16-28Z"/><path d="M60 214h132l22 14-10 14H74Z"/><path d="M192 224Q206 186 256 184L296 192 300 214 262 240H204Z"/><path d="M286 178 262 150 236 146 238 136 270 138 300 166Z"/><path d="M294 172h26q12 14 6 34l-24 4Z"/><path d="M284 236q44-26 92 18l-6 8q-42-32-80-14Z"/><path d="M62 312 200 306 204 320 60 328Z"/><path d="M34 236Q60 210 104 222L98 234Q66 226 42 246Z"/></g>
+<g fill="#e3c094"><path d="M208 220Q220 196 256 193L282 198Q250 200 226 222Z"/><path d="M302 180h14q7 10 3 22l-14 2Z"/><path d="M184 252h48v5h-48zM186 264h50v5h-50zM188 276h46v5h-46z"/><path d="M70 316l118-5v4L70 321Z"/><path d="M296 246q34-12 66 6-34-12-64-2Z"/></g>
+<g fill="#14131c"><path d="M150 214Q146 190 166 184L236 206Q250 212 246 226L226 296 252 304V314H204L202 300 214 236 176 232Q154 230 150 214Z"/><path d="M146 206Q140 138 168 98 186 82 208 94 224 110 218 140L206 204Z"/><path d="M196 108Q214 104 222 122L230 142 262 142 262 156 220 160Q210 158 206 148Z"/><path d="M178 72Q176 34 212 32 246 34 246 66L240 88Q226 100 202 96 180 92 178 72Z"/></g>
+<g fill="#e3c094"><path d="M214 52Q234 48 243 58L240 76Q226 80 212 74Z"/><path d="M186 58Q188 42 204 39 194 48 193 64Z"/><path d="M204 104Q216 112 213 138L206 176Q206 136 200 108Z"/><path d="M166 192 232 213Q240 217 238 226L222 280Q228 236 226 224Z" opacity=".9"/><path d="M154 150Q156 122 170 106 162 130 162 176Z"/><path d="M226 146h30v4h-26Z"/></g>
+<g><path d="M22 88H142V210H22Z" fill="#14131c"/><path d="M30 96H134V148H30ZM30 154H134V202H30Z" fill="#e3c094"/><path d="M74 96h14v52H74zM74 154h14v48H74z" fill="#0434a9"/><path d="M118 96h16v52h-16zM118 154h16v48h-16z" fill="#14131c" opacity=".3"/><path d="M44 46H120V88H44Z" fill="#14131c"/><path d="M51 53H113V88H51Z" fill="#fff"/><path d="M76 53h12v35H76z" fill="#14131c"/><path d="M82 52C62 26 48 36 56 46S74 54 82 52C102 26 116 36 108 46S90 54 82 52Z" fill="#14131c"/><path d="M22 118 146 226M142 100 30 214" stroke="#14131c" stroke-width="3" fill="none"/></g></g>`;
+const SHADE=`<path d="M-150 372 40 330 210 334 380 322 400 344 250 356 230 368 110 362 60 378-40 374-60 386Z" fill="#0434a9"/>`;
+$('road').innerHTML=`<svg width="0" height="0"><filter id="inky" x="-60%" y="-10%" width="180%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter><filter id="inkyer" x="-60%" y="-60%" width="200%" height="240%"><feTurbulence type="fractalNoise" baseFrequency=".035 .07" numOctaves="3" seed="9"/><feDisplacementMap in="SourceGraphic" scale="46"/></filter></svg>`+['far','mid','near'].map(k=>`<svg class="${k}" viewBox="0 0 400 356" aria-hidden="true"><g filter="url(#inkyer)">${SHADE}</g><g${k=='far'?'':' filter="url(#inky)"'}>${BODA}</g></svg>`).join('');
+{const F=$('foot'),c=F.querySelector('canvas'),g=c.getContext('webgl',{antialias:false});
+ if(!g)F.style.background='linear-gradient(#0434a9 0 72%,#d5ae80 72%)';else{
+ const sh=(k,s)=>{const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.warn(g.getShaderInfoLog(o));return o},p=g.createProgram();
+ g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));
+ g.attachShader(p,sh(g.FRAGMENT_SHADER,`precision highp float;uniform vec2 S,O;uniform float t,k;
+ float h(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+ float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+ void main(){vec2 f=vec2(gl_FragCoord.x,S.y-gl_FragCoord.y),d=(f-O)/k;d.y+=(n(vec2(f.x/k*.012,2.))-.5)*7.;
+  float r=length(d),a=atan(abs(d.y),d.x)+(n(d*.02)-.5)*.012,L=log(r+5.)-t;
+  vec3 blue=vec3(.016,.204,.663),sand=vec3(.845,.69,.51);sand*=.955+.09*n(f/k*.7)*n(f/k*.13)+.03*h(f);
+  float ground=step(0.,d.y),z=ground*431.;
+  float m=n(vec2(a*64.+z,L*13.))*.36+n(vec2(a*150.+z,L*34.+7.))*.38+n(vec2(a*330.+z,L*80.))*.26,ray=n(vec2(a*230.+z,5.));
+  vec3 col;
+  if(ground>.5){float y=d.y,th=.285+.055*smoothstep(90.,330.,y)+.05*(ray-.5)+.2*exp(-y/13.)*smoothstep(40.,420.,abs(d.x))-.2*exp(-r/110.);
+   th+=.05*smoothstep(700.,100.,abs(d.x))*smoothstep(60.,240.,y);col=mix(blue,sand,smoothstep(th-.018,th+.018,m));}
+  else{float u=-d.y,th=.60+u*.00042-.34*exp(-u/11.)*smoothstep(0.,500.,abs(d.x))-.15*exp(-u/60.)-.42*exp(-r/62.)-.13*exp(-r/300.)+.16*(.5-ray);
+   float q=smoothstep(th-.02,th+.02,m)*(.12+.88*exp(-u/140.));col=mix(blue,sand,q);}
+  gl_FragColor=vec4(col,1.);}`));
+ g.linkProgram(p);g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(p,0,'a');g.vertexAttribPointer(g.getAttribLocation(p,'a'),2,g.FLOAT,false,0,0);
+ const U=i=>g.getUniformLocation(p,i),uS=U('S'),uO=U('O'),uT=U('t'),uK=U('k');let z=1,vx=.39,to=.39,seen=false,t0=0,flow=0;
+ const drawF=()=>{g.uniform2f(uS,c.width,c.height);g.uniform2f(uO,vx*c.width,c.height-$('road').clientHeight*z*.68);g.uniform1f(uT,flow);g.uniform1f(uK,z*Math.max(.62,F.clientWidth/1546));g.drawArrays(g.TRIANGLES,0,3)};
+ const fit=()=>{z=Math.min(devicePixelRatio||1,1.5);c.width=F.clientWidth*z;c.height=F.clientHeight*z;g.viewport(0,0,c.width,c.height);drawF()};
+ const loop=t=>{if(!seen)return;const dt=Math.min(.05,(t-t0)/1000);t0=t;flow+=dt*.05;vx+=(to-vx)*Math.min(1,dt*2);drawF();requestAnimationFrame(loop)};
+ const ro=new ResizeObserver(fit);ro.observe(F);F.onpointermove=e=>{if(!calm)to=.39+(e.clientX/F.clientWidth-.5)*.12};
+ const io=new IntersectionObserver(e=>{const was=seen;seen=e[0].isIntersecting&&!calm;if(seen&&!was)requestAnimationFrame(loop)});io.observe(F)}}
+function start(d){if(d&&d.cart)s={...s,...d,d:d.d||{}};$('brand').value=s.brand;for(const i of FL)$(i).value=s.f[i]||'';controls();shelf();items();links();draw();
+  Promise.all(Object.values(FONT).map(f=>document.fonts?.load(`${f[1]} 40px ${f[2]}`,'Ag'))).then(()=>{draw();bench.layers()}).catch(()=>{})}
+const h=window.claude?.hot; h?.ready?h.ready(start):start(h?.data);
+route();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer onerror="LC.noGL()"></script>
+<script src="studio.js" defer></script></body></html>
