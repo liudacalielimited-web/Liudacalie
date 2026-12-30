@@ -183,3 +183,7 @@ footer .in{padding-top:36px}.ft{gap:26px 20px;grid-template-columns:repeat(2,min
 .road{height:250px}.road .far{width:10%;left:45%;top:44%}.road .mid{width:17%;left:58%;top:62%}.road .near{width:36%;left:76%;top:95%}
 #chat{bottom:calc(14px + env(safe-area-inset-bottom,0px))}}
 @media(max-width:1080px){#chat:not(.open){opacity:0;visibility:hidden;transform:translateY(12px)}}
+/* Client logos and credit */
+.cl{gap:13px}.cl div,.cl div+div{border:0;border-radius:10px;background:#fff;color:#000;min-height:clamp(150px,18vw,240px)}.cl div:hover{background:#fff;color:#000}.cl img{width:min(250px,74%);height:auto;transition:transform .4s var(--ease)}.cl div:hover img{transform:scale(1.04)}
+.fb a{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.fb a img{width:auto;height:28px;transition:transform .35s var(--ease)}.fb a:hover img{transform:translateY(-3px) rotate(-6deg)}
+@media(max-width:700px){.cl{gap:10px}.cl div,.cl div+div{min-height:120px}.cl img{width:170px}}
